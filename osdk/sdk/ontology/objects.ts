@@ -1,6 +1,6 @@
-export { AuditLedgerEntry } from './objects/AuditLedgerEntry.js';
-export { GovernanceDecision } from './objects/GovernanceDecision.js';
-export { MaintenanceEvent } from './objects/MaintenanceEvent.js';
-export { MonitoringCycle } from './objects/MonitoringCycle.js';
-export { PlantAdvisor } from './objects/PlantAdvisor.js';
-export { StationaryPlant } from './objects/StationaryPlant.js';
+export { RepositoryAnchor } from './objects/RepositoryAnchor.js';
+export { Isco8189ConceptNode } from './objects/Isco8189ConceptNode.js';
+export { Isco8189CrosswalkEdge } from './objects/Isco8189CrosswalkEdge.js';
+export { Isco8189Receipt } from './objects/Isco8189Receipt.js';
+export { Isco8189SchemeEntry } from './objects/Isco8189SchemeEntry.js';
+export { BunruiTaikeiScheme } from './objects/BunruiTaikeiScheme.js';
